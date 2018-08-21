@@ -1,4 +1,4 @@
-# Vienna Deep Learning Meetup - Wiki
+# Pages moved from Meetup.com
 
 * [[Getting Started in Deep Learning]]
 * [[GPU Compute Providers]]
