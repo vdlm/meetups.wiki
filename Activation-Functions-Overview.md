@@ -89,11 +89,14 @@ Advantages
 *    Efficient gradient propagation: No vanishing gradient problem or exploding effect.
 *    Efficient computation: Only comparison, addition and multiplication.
 
-### Leaky ReLU
+### Extensions of ReLU
 
-Leaky ReLUs allow a small, non-zero gradient when the unit is not active: 
+These newer variations of the ReLU provide some advantages over the original ReLU:
 
+* Leaky ReLUs allow a small, non-zero gradient when the unit is not active: 
 ![Leaky ReLU function](https://upload.wikimedia.org/math/5/2/f/52f61ab387cca357df6b16972f3d2deb.png)
+* ELU
+* SELU
 
 ## Softplus Function
 
