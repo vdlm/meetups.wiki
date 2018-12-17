@@ -20,8 +20,14 @@ Google DeepMind - Dec 2014
 Visualizing and Understanding Convolutional Networks
 (http://arxiv.org/abs/1311.2901)
 
-[b]DL Optimizations[/b]
+## Optimizations
 
 Neural Networks with Few Multiplications
 (http://arxiv.org/pdf/1510.03009v1.pdf?imm_mid=0dc617&cmp=em-data-na-na-newsltr_20151118) (Integer multiplication) - Bengio and others
-> "First we stochastically binarize weights to convert multiplications involved in computing hidden states to sign changes. Second, while back-propagating error derivatives, in addition to binarizing the weights, we quantize the representations at each layer to convert the remaining multiplications into binary shifts. Experimental results across 3 pop- ular datasets (MNIST, CIFAR10, SVHN) show that this approach not only does not hurt classification performance but can result in even better performance than standard stochastic gradient descent training, paving the way to fast, hardware- friendly training of neural networks.“
+> "First we stochastically binarize weights to convert multiplications involved in computing hidden states to sign changes. Second, while back-propagating error derivatives, in addition to binarizing the weights, we quantize the representations at each layer to convert the remaining multiplications into binary shifts. Experimental results across 3 popular datasets (MNIST, CIFAR10, SVHN) show that this approach not only does not hurt classification performance but can result in even better performance than standard stochastic gradient descent training, paving the way to fast, hardware- friendly training of neural networks.“
+
+
+## Triplet Loss
+
+Triplet Loss and Online Triplet Mining in TensorFlow
+https://omoindrot.github.io/triplet-loss
