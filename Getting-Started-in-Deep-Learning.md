@@ -5,6 +5,9 @@ Neural Networks demystified: https://www.youtube.com/watch?v=bxe2T-V8XRs
 
 A quick video intro to Deep Learning: https://www.youtube.com/watch?v=N4gDikiec8E&list=TLGGOKMRnS58gJYwNzAyMjAxNw
 
+A "Simple Guide to Deep Learning"
+https://www.id.vc/download/simple-guide-to-deep-learning.pdf
+
 A Brief Overview of Deep Learning
 http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html 
 
