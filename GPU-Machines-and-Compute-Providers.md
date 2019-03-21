@@ -1,9 +1,21 @@
-Here we want to collect links to cloud services that offer GPU computing power.
+Links to 
+1. articles how to build or buy GPU machines
+2. dedicated GPU hosting servers
+3. cloud services that offer GPU computing power
+
+# Own GPU Machines
 
 ## Build your own Machine
 
 Why building your own Deep Learning Computer is 10x cheaper than AWS
 https://medium.com/the-mission/why-building-your-own-deep-learning-computer-is-10x-cheaper-than-aws-b1c91b55ce8c
+
+# Cloud Services and dedicated GPU hosters
+
+## Search engine for GPU servers
+
+Vast.ai - find the best cloud GPU rentals
+https://vast.ai/
 
 ## Amazon AWS
 https://aws.amazon.com/de/ec2/elastic-gpus/
