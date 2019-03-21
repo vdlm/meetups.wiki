@@ -11,4 +11,4 @@
 * [[Common Questions and Terminology]]
 * [[Software Tools for DL]]
 * [[Code Repositories]]
-* [[GPU Compute Providers]]
+* [[GPU Machines and Compute Providers]]
