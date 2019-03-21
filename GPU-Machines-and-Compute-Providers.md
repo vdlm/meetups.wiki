@@ -1,0 +1,28 @@
+Here we want to collect links to cloud services that offer GPU computing power.
+
+## Build your own Machine
+
+Why building your own Deep Learning Computer is 10x cheaper than AWS
+https://medium.com/the-mission/why-building-your-own-deep-learning-computer-is-10x-cheaper-than-aws-b1c91b55ce8c
+
+## Amazon AWS
+https://aws.amazon.com/de/ec2/elastic-gpus/
+rather expensive
+
+also have a look at Amazon Sagemaker:
+https://aws.amazon.com/sagemaker/
+
+## Exoscale
+Swiss company (NO links to the USA), with a planned data center in Vienna.
+https://www.exoscale.ch/gpu/
+At the time of writing offers NVIDIA Tesla P100.
+Entry added: 18.05.2017
+
+## Hetzner
+Single GPU server at a price of 115 EUR per month:
+https://www.hetzner.de/dedicated-rootserver/ex51-ssd-gpu
+Recommended to add an NVMe disk.
+They don't offer multi-GPU servers
+
+## OVH
+https://www.ovh.de/dedicated_server/gpu/
