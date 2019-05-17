@@ -10,8 +10,8 @@ A quick video intro to Deep Learning: https://www.youtube.com/watch?v=N4gDikiec8
 A "Simple Guide to Deep Learning"
 https://www.id.vc/download/simple-guide-to-deep-learning.pdf
 
-A Brief Overview of Deep Learning
-http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html 
+A Brief Overview of Deep Learning (by Ilya Sutskever):
+http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html
 
 Google's Machine Learning & Deep Learning 101:
 https://docs.google.com/presentation/d/1kSuQyW5DTnkVaZEjGYCkfOxvzCqGEFzWBy4e9Uedd9k/preview?imm_mid=0f9b7e&cmp=em-data-na-na-newsltr_20171213&slide=id.g24521cd995_0_459
@@ -19,6 +19,8 @@ https://docs.google.com/presentation/d/1kSuQyW5DTnkVaZEjGYCkfOxvzCqGEFzWBy4e9Ued
 Neural Networks and Deep Learning: excellent online book to get you started in Deep Learning (with Implementation Examples)
 http://neuralnetworksanddeeplearning.com/ 
 
+Overview of gradient descent algorithms
+http://sebastianruder.com/optimizing-gradient-descent/
 
 
 
