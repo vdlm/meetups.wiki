@@ -1,5 +1,7 @@
 These are the recommended links for getting into Deep Learning:
 
+# Overview
+
 Video for a really basic overview:
 Neural Networks demystified: https://www.youtube.com/watch?v=bxe2T-V8XRs
 
@@ -14,11 +16,21 @@ http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html
 Google's Machine Learning & Deep Learning 101:
 https://docs.google.com/presentation/d/1kSuQyW5DTnkVaZEjGYCkfOxvzCqGEFzWBy4e9Uedd9k/preview?imm_mid=0f9b7e&cmp=em-data-na-na-newsltr_20171213&slide=id.g24521cd995_0_459
 
+CNN for Tutorial for Beginners:
+https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721#.eqa6mutuz
+
+
+# Tutorials
+
 A Primer on Deep Learning
 https://www.datarobot.com/blog/a-primer-on-deep-learning/ 
 
-Keras Tutorial: https://keras.io/#getting-started-30-seconds-to-keras
-(Note: Keras is a framework on top of Tensorflow to make your life easier)
+Keras Tutorial: 
+Keras is a framework on top of Tensorflow to make it easy to code Neural Networks quickly
+https://keras.io/#getting-started-30-seconds-to-keras
+
+Fast.ai: free courses for coders
+https://www.fast.ai
 
 Tom Lidy's Deep Learning Tutorials:
 Deep Learning with Keras: https://github.com/tuwien-musicir/DL_Tutorial
@@ -32,15 +44,15 @@ https://adeshpande3.github.io/adeshpande3.github.io/The-9-Deep-Learning-Papers-Y
 Essential Cheat Sheets for Machine Learning and Deep Learning Engineers
 https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5
 
+# Books
+
 Online Books/Courses with Implementation Examples
 http://neuralnetworksanddeeplearning.com/ 
 http://cs231n.stanford.edu/ 
 http://deeplearning.net/tutorial 
 
-Tutorial for Beginners:
-https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721#.eqa6mutuz
+# More Reading 
 
-
-More Readings: http://deeplearning.net/reading-list/ 
+* http://deeplearning.net/reading-list/ 
 
 More Software Links: http://deeplearning.net/software_links/ 
