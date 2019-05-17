@@ -38,18 +38,22 @@ Deep Learning for Music Classification: https://github.com/tuwien-musicir/DL_MIR
 
 Crash Course in Convolutional Neural Networks: http://machinelearningmastery.com/crash-course-convolutional-neural-networks/
 
+Deeplearning.net Tutorials collection: 
+http://deeplearning.net/tutorial 
+
 The 9 Deep Learning Papers You Need To Know About (Understanding CNNs Part 3):
 https://adeshpande3.github.io/adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html
 
 Essential Cheat Sheets for Machine Learning and Deep Learning Engineers
 https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5
 
+
+
 # Books
 
 Online Books/Courses with Implementation Examples
-http://neuralnetworksanddeeplearning.com/ 
-http://cs231n.stanford.edu/ 
-http://deeplearning.net/tutorial 
+* http://neuralnetworksanddeeplearning.com/ 
+* http://cs231n.stanford.edu/ 
 
 # More Reading 
 
