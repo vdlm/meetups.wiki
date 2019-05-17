@@ -1,5 +1,3 @@
-# Software Frameworks for Deep Learning
-
 Very good list of Software toolboxes for Deep Learning:
 http://deeplearning.net/software_links/
 
@@ -94,9 +92,9 @@ Relatively new compared to some other libraries on this list but buzzing with de
 
 more deep learning libraries: https://news.ycombinator.com/item?id=9283105
 
-## Data Augmentation
+# Data Augmentation
 
-### Data Augmentation for Audio
+## Data Augmentation for Audio
 
 muda - Python library for augmenting annotated Audio data
 https://github.com/bmcfee/muda
@@ -106,7 +104,7 @@ SpecAugment (Google):
 * Paper: https://arxiv.org/pdf/1904.08779.pdf
 * PyTorch implementation: https://github.com/zcaceres/spec_augment
 
-## Parameter Optimization
+# Parameter Optimization
 
 hyperopt - Distributed Asynchronous Hyperparameter Optimization in Python
 (https://github.com/jaberg/hyperopt)
@@ -121,7 +119,7 @@ DataValoris
 http://www.datavaloris.com/en/
 Commercial cloud platform to optimize your neural networks.
 
-## Python toolboxes
+# Python toolboxes
 
 Anaconda
 (https://store.continuum.io/cshop/anaconda/)
@@ -141,7 +139,7 @@ A really good IDE for Python with code assistance/completition, refactoring etc.
 It is free for students and for research projects (besides a free community edition).
 
 
-#### Theano-based Libraries
+# Theano-based Libraries
 
 **_Note: Theano is no longer developed since v1.0 in 2017._**
 
