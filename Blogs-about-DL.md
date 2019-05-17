@@ -1,15 +1,13 @@
+Lernapparat
+http://lernapparat.de
+
 Wild ML: AI and DL Blog
 http://www.wildml.com
 
 Wild ML: Learning reinforcement learning:
 http://www.wildml.com/2016/10/learning-reinforcement-learning/
 
-A Brief Overview of Deep Learning
-(http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html)
-by Ilya Sutskever 
-
-Overview of gradient descent algorithms
-http://sebastianruder.com/optimizing-gradient-descent/
+# DL on Music
 
 Sander Dieleman's Blog (http://benanne.github.io/)
 Sander Dieleman is a Deep Learning expert who worked at Spotify on a CNN based raw spectral music recommendation tool. His blog contains information about this and about some other Deep Learning related stuff. (Including writeups for Kaggle solutions)
@@ -17,6 +15,8 @@ He held a presentation at OFAI on 28.05.2015. He now works at Google DeepMind.
 
 Recommending music on Spotify with deep learning
 (http://benanne.github.io/2014/08/05/spotify-cnns.html)
+
+# Other topics
 
 Classifying plankton with deep neural networks
 (http://benanne.github.io/2015/03/17/plankton.html)
