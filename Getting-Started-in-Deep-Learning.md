@@ -16,8 +16,10 @@ http://yyue.blogspot.co.at/2015/01/a-brief-overview-of-deep-learning.html
 Google's Machine Learning & Deep Learning 101:
 https://docs.google.com/presentation/d/1kSuQyW5DTnkVaZEjGYCkfOxvzCqGEFzWBy4e9Uedd9k/preview?imm_mid=0f9b7e&cmp=em-data-na-na-newsltr_20171213&slide=id.g24521cd995_0_459
 
-CNN for Tutorial for Beginners:
-https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721#.eqa6mutuz
+Neural Networks and Deep Learning: excellent online book to get you started in Deep Learning (with Implementation Examples)
+http://neuralnetworksanddeeplearning.com/ 
+
+
 
 
 # Tutorials
@@ -32,31 +34,35 @@ https://keras.io/#getting-started-30-seconds-to-keras
 Fast.ai: free courses for coders
 https://www.fast.ai
 
-Tom Lidy's Deep Learning Tutorials:
-Deep Learning with Keras: https://github.com/tuwien-musicir/DL_Tutorial
-Deep Learning for Music Classification: https://github.com/tuwien-musicir/DL_MIR_Tutorial
-
-Crash Course in Convolutional Neural Networks: http://machinelearningmastery.com/crash-course-convolutional-neural-networks/
+The 9 Deep Learning Papers You Need To Know About (Understanding CNNs Part 3):
+https://adeshpande3.github.io/adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html
 
 Deeplearning.net Tutorials collection: 
 http://deeplearning.net/tutorial 
 
-The 9 Deep Learning Papers You Need To Know About (Understanding CNNs Part 3):
-https://adeshpande3.github.io/adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html
-
 Essential Cheat Sheets for Machine Learning and Deep Learning Engineers
 https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5
 
+## CNN Tutorials
 
+Crash Course in Convolutional Neural Networks: 
+http://machinelearningmastery.com/crash-course-convolutional-neural-networks/
 
-# Books
+CNN for Tutorial for Beginners:
+https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721#.eqa6mutuz
 
-Online Books/Courses with Implementation Examples
-* http://neuralnetworksanddeeplearning.com/ 
-* http://cs231n.stanford.edu/ 
+Tom Lidy's Deep Learning Tutorials:
+* Deep Learning Tutorial on Convolutional Neural Networks (CNN) [2019 update]: https://github.com/audiofeature/DeepLearningTutorial_2019
+* Deep Learning with Keras: https://github.com/tuwien-musicir/DL_Tutorial
+* Deep Learning for Music Classification: https://github.com/tuwien-musicir/DL_MIR_Tutorial
+
+Stanford Course on Convolutional Neural Networks for Visual Recognition:
+http://cs231n.stanford.edu/ 
 
 # More Reading 
 
-* http://deeplearning.net/reading-list/ 
+http://deeplearning.net/reading-list/ 
 
-More Software Links: http://deeplearning.net/software_links/ 
+# Software Links: 
+
+http://deeplearning.net/software_links/ 
