@@ -62,7 +62,3 @@ http://cs231n.stanford.edu/
 # More Reading 
 
 http://deeplearning.net/reading-list/ 
-
-# Software Links: 
-
-http://deeplearning.net/software_links/ 
