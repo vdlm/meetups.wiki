@@ -25,10 +25,9 @@ http://sebastianruder.com/optimizing-gradient-descent/
 
 
 # Tutorials
-[Beginner's Check: Which tutorials to do?] (https://fruitpunch.ai/wp-content/uploads/2019/06/Tutorials.pdf)
+[Beginner's Check: Which tutorials to do?](https://fruitpunch.ai/wp-content/uploads/2019/06/Tutorials.pdf)
 
-[A Primer on Deep Learning]
-(https://www.datarobot.com/blog/a-primer-on-deep-learning/)
+[A Primer on Deep Learning](https://www.datarobot.com/blog/a-primer-on-deep-learning/)
 
 Keras Tutorial: 
 Keras is a framework on top of Tensorflow to make it easy to code Neural Networks quickly
