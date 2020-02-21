@@ -32,7 +32,7 @@ Entry added: 18.05.2017
 
 ## Hetzner
 Single GPU server at a price of 115 EUR per month:
-https://www.hetzner.de/dedicated-rootserver/ex51-ssd-gpu
+https://www.hetzner.de/dedicated-rootserver/ex51-ssd-gpu/konfigurator
 Recommended to add an NVMe disk.
 They don't offer multi-GPU servers
 
