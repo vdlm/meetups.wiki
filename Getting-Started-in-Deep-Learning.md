@@ -45,6 +45,9 @@ http://deeplearning.net/tutorial
 Essential Cheat Sheets for Machine Learning and Deep Learning Engineers
 https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5
 
+7 Essential AI YouTube Channels
+https://towardsdatascience.com/7-essential-ai-youtube-channels-d545ab401c4
+
 ## CNN Tutorials
 
 Crash Course in Convolutional Neural Networks: 
